@@ -517,6 +517,7 @@ const songTitles = [
     "Minecraft Speedrunning: A Brief History",
     "DRAWS DO NOT COUNT.",
     "Porter Robinson's 'Nurture' Slowed 800%",
+    "Bull of Heaven - I Will Climb Alone",
     
 ]
 
