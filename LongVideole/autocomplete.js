@@ -518,6 +518,8 @@ const songTitles = [
     "DRAWS DO NOT COUNT.",
     "Porter Robinson's 'Nurture' Slowed 800%",
     "Bull of Heaven - I Will Climb Alone",
+    "The Group Skyblock: Full Movie",
+    "Discord VCs at 7AM",
     
 ]
 
